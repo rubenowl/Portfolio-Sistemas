@@ -29,12 +29,13 @@ Todo funciona en VMware Workstation, en una red aislada.
 | # | Laboratorio | Qué demuestra |
 |---|---|---|
 | 01 | [Active Directory, DNS y DHCP](01-active-directory-dns-dhcp) | Controlador de dominio desde cero, unidades organizativas, usuarios y grupos, equipo unido al dominio, DHCP en Windows Server y vigilancia del SIEM sobre el controlador de dominio |
+| 02 | [Directivas de grupo (GPO)](02-directivas-de-grupo) | Política de contraseñas y bloqueo, GPO de equipo y de usuario, herencia, restricciones por departamento, diagnóstico con `gpresult` y bloqueo de cuenta visto en el SIEM |
 
-**Próximos:** directivas de grupo (GPO), servidor de archivos con permisos NTFS, copias de seguridad, PowerShell para administración, parches con WSUS, Linux (Rocky Linux) y monitorización con Zabbix.
+**Próximos:** servidor de archivos con permisos NTFS, copias de seguridad, PowerShell para administración, parches con WSUS, Linux (Rocky Linux) y monitorización con Zabbix.
 
 ## Herramientas
 
-**Windows Server:** Active Directory, DNS, DHCP, PowerShell
+**Windows Server:** Active Directory, DNS, DHCP, directivas de grupo (GPO), PowerShell
 **Red:** FortiGate (políticas, NAT, DHCP), diagnóstico de red (ping, ARP, nslookup)
 **Seguridad:** Wazuh (SIEM), eventos de seguridad de Windows
 **Virtualización:** VMware Workstation
